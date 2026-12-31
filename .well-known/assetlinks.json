@@ -1,0 +1,5 @@
+[
+  {"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "br.maximus.financas", "sha256_cert_fingerprints": ["E8:F9:21:40:87:0E:31:65:0F:F3:3B:7A:EA:0E:5A:1C:4D:D3:02:4C:B5:DB:7A:03:61:C2:49:37:36:8F:92:2F"]}},
+  {"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "br.maximus.cadernodecampo", "sha256_cert_fingerprints": ["E8:F9:21:40:87:0E:31:65:0F:F3:3B:7A:EA:0E:5A:1C:4D:D3:02:4C:B5:DB:7A:03:61:C2:49:37:36:8F:92:2F"]}},
+  {"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "br.maximus.biblioteca", "sha256_cert_fingerprints": ["E8:F9:21:40:87:0E:31:65:0F:F3:3B:7A:EA:0E:5A:1C:4D:D3:02:4C:B5:DB:7A:03:61:C2:49:37:36:8F:92:2F"]}}
+]
